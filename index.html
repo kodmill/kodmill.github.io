@@ -42,16 +42,16 @@
   header.top { position: absolute; inset: 0 0 auto 0; z-index: 2; }
   header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
   .brand { display: flex; align-items: center; gap: 10px; color: var(--cream); font-family: Jua, Pretendard, sans-serif; font-weight: 400; font-size: 21px; }
-  .brand svg { width: 34px; height: 28px; }
+  .brand svg { width: 34px; height: 34px; }
   .top nav { display: flex; gap: 28px; }
   .top nav a { color: var(--cream); opacity: .72; font-size: 15px; }
   .top nav a:hover { opacity: 1; }
 
   .hero { background: var(--ink); color: var(--cream); padding: 176px 0 136px; }
   .hero .mark { display: flex; align-items: center; gap: 30px; margin-bottom: 56px; }
-  .hero .mark .sym { width: 144px; height: 120px; flex: none; }
-  .hero .mark .han { font-family: Jua, Pretendard, sans-serif; font-size: 112px; font-weight: 400; line-height: 1; }
-  .blades { transform-box: view-box; transform-origin: 60px 50px; animation: spin 20s linear infinite; }
+  .hero .mark .sym { width: 136px; height: 136px; flex: none; }
+  .hero .mark .word { flex: 0 1 620px; min-width: 0; height: auto; }
+  .blades { transform-box: view-box; transform-origin: 64px 64px; animation: spin 20s linear infinite; }
   .hero .mark:hover .blades { animation-duration: 2.5s; }
   @keyframes spin { to { transform: rotate(360deg); } }
   @media (prefers-reduced-motion: reduce) { .blades { animation: none; } }
@@ -114,8 +114,7 @@
     .top nav a.hide-sm { display: none; }
     .hero { padding: 128px 0 96px; }
     .hero .mark { gap: 18px; margin-bottom: 40px; }
-    .hero .mark .sym { width: 90px; height: 75px; }
-    .hero .mark .han { font-size: 64px; }
+    .hero .mark .sym { width: 72px; height: 72px; }
     section { padding: 76px 0; }
   }
 </style>
@@ -123,20 +122,14 @@
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <g id="brackets"><path d="M24 30 L8 50 L24 70 M96 30 L112 50 L96 70" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
-    <g id="blade-set" fill="#E0952B" stroke="#E0952B" stroke-width="4" stroke-linejoin="round">
-      <path d="M69 47 L93 41.5 L93 58.5 L69 53 Z" transform="rotate(45 60 50)"/>
-      <path d="M69 47 L93 41.5 L93 58.5 L69 53 Z" transform="rotate(135 60 50)"/>
-      <path d="M69 47 L93 41.5 L93 58.5 L69 53 Z" transform="rotate(225 60 50)"/>
-      <path d="M69 47 L93 41.5 L93 58.5 L69 53 Z" transform="rotate(315 60 50)"/>
-      <circle cx="60" cy="50" r="5.5" fill="none" stroke-width="5"/>
-    </g>
+    <g id="mill" transform="translate(64 64)"><g transform="rotate(0)"><path d="M18 -18 H0 A18 18 0 0 0 0 18 H18" transform="translate(12 -37) rotate(90)" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="rotate(90)"><path d="M18 -18 H0 A18 18 0 0 0 0 18 H18" transform="translate(12 -37) rotate(90)" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="rotate(180)"><path d="M18 -18 H0 A18 18 0 0 0 0 18 H18" transform="translate(12 -37) rotate(90)" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="rotate(270)"><path d="M18 -18 H0 A18 18 0 0 0 0 18 H18" transform="translate(12 -37) rotate(90)" fill="none" stroke="#E0952B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+    <symbol id="wordmark" viewBox="-5 -23 393 46"><path d="M18 -18 H0 A18 18 0 0 0 0 18 H18" transform="translate(18 0) rotate(0)" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M-16.36 -7.5 A18 18 0 0 1 16.36 -7.5" transform="translate(71 0) rotate(0)" fill="none" stroke="#E0952B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M-16.36 -7.5 A18 18 0 0 1 16.36 -7.5" transform="translate(71 0) rotate(180)" fill="none" stroke="#E0952B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 -18 H0 A18 18 0 0 0 0 18 H18" transform="translate(124 0) rotate(180)" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 -18 H0 A18 18 0 0 0 0 18 H18" transform="translate(178 0) rotate(0)" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M1 0 H15" transform="translate(178 0) rotate(0)" fill="none" stroke="#E0952B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 -18 H0 A18 18 0 0 0 0 18 H18" transform="translate(234 0) rotate(90)" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 -18 H0 A18 18 0 0 0 0 18 H18" transform="translate(270 0) rotate(90)" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 -18 V18" transform="translate(308 0) rotate(0)" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 -18 V0 A18 18 0 0 0 18 18 h3" transform="translate(328 0) rotate(0)" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 -18 V0 A18 18 0 0 0 18 18 h3" transform="translate(362 0) rotate(0)" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   </defs>
 </svg>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="코드밀 홈"><svg viewBox="0 0 120 100"><use href="#brackets"/><use href="#blade-set"/></svg>코드밀</a>
+    <a class="brand" href="/" aria-label="코드밀 홈"><svg viewBox="0 0 128 128"><use href="#mill"/></svg>코드밀</a>
     <nav>
       <a class="hide-sm" href="#about">회사 소개</a>
       <a class="hide-sm" href="#services">사업 분야</a>
@@ -150,8 +143,8 @@
   <div class="hero">
     <div class="wrap">
       <div class="mark" role="img" aria-label="코드밀 로고">
-        <svg class="sym" viewBox="0 0 120 100"><use href="#brackets"/><g class="blades"><use href="#blade-set"/></g></svg>
-        <span class="han">코드밀</span>
+        <svg class="sym" viewBox="0 0 128 128"><g class="blades"><use href="#mill"/></g></svg>
+        <svg class="word" viewBox="0 0 393 46"><use href="#wordmark"/></svg>
       </div>
       <h1>잘 <em>돌아가는</em> 소프트웨어를 만듭니다.</h1>
       <p>기획부터 개발, 배포와 운영까지 직접 맡습니다.</p>
